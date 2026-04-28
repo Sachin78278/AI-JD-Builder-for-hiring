@@ -1,0 +1,4 @@
+python-docx
+streamlit
+google-generativeai
+python-docx
